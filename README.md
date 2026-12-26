@@ -22,6 +22,6 @@ Skills Demonstrated
 
 SQL Data Cleaning, MySQL, CTEs, Window Functions, Data Transformation.
 
-Author
+# Author
 
-Rahul
+Rahul Singh Rawat
